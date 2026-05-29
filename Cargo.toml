@@ -133,7 +133,7 @@ serde_test = "1"
 serial_test = "3.0"
 sha2 = { version = "0.10" }
 syn = { version = "2.0.87", features = ["full"] }
-tar = { version = "0.4.44", default-features = false }
+tar = { version = "0.4.46", default-features = false }
 thiserror = "1.0"
 time = { version = "0.3.41", features = [
   "serde-well-known",
